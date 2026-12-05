@@ -8,7 +8,7 @@
 // Label teknis tanpa kurung (mis. tombol 'Z', 'R') boleh dibiarkan.
 // =====================================================================
 window.TEKS = {
-  judulGame:     '[JUDUL GAME]',
+  judulGame:     'Lose the Keys',
   subjudul:      '[SUBJUDUL / TAGLINE]',
   menuMulai:     '[MULAI]',
   menuLevel:     '[PILIH LEVEL]',
