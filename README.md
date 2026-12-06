@@ -1,6 +1,6 @@
 # Lose the Keys
 
-Game puzzle berbasis grid untuk **Gamitek Game Jam 2026 — tema "Lose to Win"**.
+Game puzzle berbasis grid yang bisa dimainkan langsung di browser.
 
 Kamu punya empat tombol arah. Untuk keluar dari tiap ruangan, kamu harus **menyerahkan** tombol-tombol itu ke mesin: rakit dan tembok. Setiap tombol yang diserahkan tidak bisa kamu pakai lagi, dan sejak itu tombol tersebut hanya menggerakkan mesinnya. Kehilangan kendali justru jadi jalan untuk menang.
 
@@ -64,4 +64,4 @@ Semua grafis dan suara dibuat lewat kode (canvas + Web Audio), tanpa file aset.
 
 ## Catatan
 
-Teks dalam game yang masih bertanda `[ ... ]` (lihat screenshot) adalah placeholder. Sesuai aturan lomba, teks tersebut ditulis sendiri oleh tim di [text.js](text.js) dan [levels.js](levels.js).
+Teks dalam game yang masih bertanda `[ ... ]` (lihat screenshot) adalah placeholder. Teks tersebut bisa diganti di [text.js](text.js) dan [levels.js](levels.js).
